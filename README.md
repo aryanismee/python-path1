@@ -9,3 +9,4 @@ Started 24 Dec 2026.
 - Day 3: Loops
 - Day 4: Strings
 - Day 5: Lists (in progress)
+- Day 6: Dicts and Sets
