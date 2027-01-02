@@ -11,6 +11,12 @@ Started 24 Dec 2026.
 - Day 5: Lists
 - Day 6: Dicts and Sets
 - Day 7: Functions
-- Day 8: While Loops (in progress)
+- Day 8: While Loops
+- Day 9: Comprehensions and Tuples
+- Day 10: Files
 
-24 of 30 programs done so far.
+28 of 30 programs done so far. Day 9 and 10 were uploaded together.
+
+## Next
+Finish the 30 programs, then start DSA from 7 Jan 2027.
+Goal: a strong tech placement.
